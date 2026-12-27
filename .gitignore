@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Datasets & large files
+data/
+dataset/
+*.csv
+*.zip
+*.tar.gz
+
+# Trained ML models
+*.h5
+*.pkl
+*.pt
+*.pth
+*.onnx
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
